@@ -11,7 +11,7 @@ To set up the project, create a virtual environment and install the dependencies
 ### Latest Working Version
 
 **`audiogui2.py`**  
-**Last confirmed working:** 12.13, 13/10/2026
+**Last confirmed working:** 18.40hrs, 30/11/2026
 I have purchased all this songs on CD, this coverts faster!
 
 
